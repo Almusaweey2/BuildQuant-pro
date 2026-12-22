@@ -1,0 +1,6 @@
+{
+  "name": "BuildQuant Pro",
+  "description": "Mobile-first, offline-capable construction estimation and Bill of Quantities (BOQ) PWA from foundation to painting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
